@@ -1,0 +1,36 @@
+{
+  "manifest_hash": "cadf1c605db85e736ca6b5d04b8087c8642bad52d600186fcd85b93b771740d8",
+  "split": "test",
+  "seed": 42,
+  "sessions": 30,
+  "selection_method": "One complete task group per MemoryArena subset, selected in source test80 order; no rewards used.",
+  "subsets": {
+    "bundled_shopping": {
+      "groups": 1,
+      "sessions": 6
+    },
+    "progressive_search": {
+      "groups": 1,
+      "sessions": 6
+    },
+    "group_travel_planner": {
+      "groups": 1,
+      "sessions": 7
+    },
+    "formal_reasoning_math": {
+      "groups": 1,
+      "sessions": 8
+    },
+    "formal_reasoning_phys": {
+      "groups": 1,
+      "sessions": 3
+    }
+  },
+  "group_ids": [
+    "bundled_shopping:112",
+    "progressive_search:19",
+    "group_travel_planner:94",
+    "formal_reasoning_math:11",
+    "formal_reasoning_phys:19"
+  ]
+}

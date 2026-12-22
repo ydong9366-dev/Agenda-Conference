@@ -1,0 +1,9 @@
+{
+  "manifest_hash": "ef11418eaacad8d0626f991a56712692e4ef8f4ae6abdde63534d9bf1e9b4263",
+  "split": "test",
+  "group_ids": [
+    "formal_reasoning_phys:15",
+    "formal_reasoning_phys:11"
+  ],
+  "sessions": 6
+}

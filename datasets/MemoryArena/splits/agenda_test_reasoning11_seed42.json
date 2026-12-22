@@ -1,0 +1,12 @@
+{
+  "manifest_hash": "cadf1c605db85e736ca6b5d04b8087c8642bad52d600186fcd85b93b771740d8",
+  "split": "test",
+  "seed": 42,
+  "sessions": 11,
+  "selection_method": "Keep the complete math and physics groups from agenda_test5groups_seed42.json, preserving within-group session order; no reasoning rewards used for selection.",
+  "subsets": {
+    "formal_reasoning_math": {"groups": 1, "sessions": 8},
+    "formal_reasoning_phys": {"groups": 1, "sessions": 3}
+  },
+  "group_ids": ["formal_reasoning_math:11", "formal_reasoning_phys:19"]
+}

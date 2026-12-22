@@ -1,0 +1,52 @@
+# Agenda project dependencies (Python 3.10+).
+# Install: python -m pip install -r requirements.txt
+# For CUDA, install the appropriate PyTorch build from https://pytorch.org first.
+
+# Training, embeddings, and data processing
+numpy>=1.26.4,<2
+pandas>=2.0,<3
+scipy>=1.11,<2
+scikit-learn>=1.3,<2
+torch>=2.2,<3
+sentence-transformers>=3.0,<4
+transformers>=4.44.2,<5
+tqdm>=4.66.5,<5
+openpyxl>=3.1.5,<4
+
+# LLM clients and agent infrastructure
+openai>=1.46.0,<2
+httpx>=0.25.2,<0.28
+python-dotenv>=1.0.0,<2
+class-registry>=2.1,<3
+tenacity>=8.5.0,<9
+tiktoken>=0.7.0,<1
+langchain-core>=0.3,<0.4
+langchain-openai>=0.2,<0.3
+langchain-google-genai>=2.0,<3
+
+# Visualization
+matplotlib>=3.9.2,<4
+networkx>=3.2.1,<4
+
+# Search, document readers, and other tools
+aiohttp>=3.10.5,<4
+arxiv>=2.1.3,<3
+astunparse>=1.6.3,<2
+beautifulsoup4>=4.12.3,<5
+charset-normalizer>=3.3.2,<4
+fastapi>=0.109.2,<1
+google-api-python-client>=2.146.0,<3
+Markdown>=3.7,<4
+pydantic>=2.9.2,<3
+pylatexenc>=2.10,<3
+PyPDF2>=3.0.1,<4
+python-docx>=1.1.2,<2
+python-pptx>=0.6.23,<2
+pytube>=15.0.0,<16
+PyYAML>=6.0.1,<7
+requests>=2.32.3,<3
+wikipedia>=1.4.0,<2
+
+# Tests
+pytest>=8.3.3,<9
+pytest-asyncio>=0.23.8,<0.24

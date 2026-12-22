@@ -1,0 +1,44 @@
+{
+  "manifest_hash": "cadf1c605db85e736ca6b5d04b8087c8642bad52d600186fcd85b93b771740d8",
+  "split": "test",
+  "seed": 42,
+  "sessions": 80,
+  "selection_method": "Fixed per-subset session quotas approximating original proportions, with at least one complete group per subset; seeded shuffle and subset sum; no rewards used.",
+  "subsets": {
+    "bundled_shopping": {
+      "groups": 2,
+      "sessions": 12
+    },
+    "progressive_search": {
+      "groups": 4,
+      "sessions": 27
+    },
+    "group_travel_planner": {
+      "groups": 5,
+      "sessions": 30
+    },
+    "formal_reasoning_math": {
+      "groups": 1,
+      "sessions": 8
+    },
+    "formal_reasoning_phys": {
+      "groups": 1,
+      "sessions": 3
+    }
+  },
+  "group_ids": [
+    "bundled_shopping:112",
+    "bundled_shopping:146",
+    "progressive_search:19",
+    "progressive_search:28",
+    "progressive_search:59",
+    "progressive_search:34",
+    "group_travel_planner:94",
+    "group_travel_planner:99",
+    "group_travel_planner:121",
+    "group_travel_planner:192",
+    "group_travel_planner:88",
+    "formal_reasoning_math:11",
+    "formal_reasoning_phys:19"
+  ]
+}

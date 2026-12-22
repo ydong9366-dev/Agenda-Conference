@@ -1,0 +1,28 @@
+{
+  "official_root": "../MemoryArena-official",
+  "enabled_subsets": [
+    "formal_reasoning_math",
+    "formal_reasoning_phys"
+  ],
+  "reasoning": {
+    "model_name": "gpt-5-mini",
+    "backend": "openai",
+    "temperature": 0.0,
+    "max_tokens": 4096
+  },
+  "travel_database": "../MemoryArena-official/env/env_systems/travel_planner_env/database",
+  "search": {
+    "provider": "openai",
+    "openai_model": "text-embedding-3-small",
+    "index_path": "../MemoryArena-official/env/env_systems/web_search_env/embeddings/shard*.index",
+    "id_map_path": "../MemoryArena-official/env/env_systems/web_search_env/embeddings/shard*_id_map.json",
+    "corpus_path": "../MemoryArena-official/env/env_systems/web_search_env/data/corpus.jsonl"
+  },
+  "search_judge_model": "gpt-4.1",
+  "shopping": {
+    "upstream_env_server_base": "http://127.0.0.1:36004",
+    "product_catalog_dir": "../MemoryArena-official/data/shopping/product_catalog",
+    "action_format": "react",
+    "timeout": 300
+  }
+}

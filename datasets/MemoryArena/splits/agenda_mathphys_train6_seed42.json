@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "seed": 42,
+  "dataset": "memoryarena",
+  "protocol": "Math/physics-only split with six complete training groups; validation is empty; original test groups held out.",
+  "source_sha256": "b5648488cc9383c04d15cfb2690a94978f52822d5d7c26b894d53ef01d36e9cc",
+  "splits": {
+    "train": [
+      "formal_reasoning_math:22",
+      "formal_reasoning_math:13",
+      "formal_reasoning_math:6",
+      "formal_reasoning_phys:18",
+      "formal_reasoning_phys:5",
+      "formal_reasoning_phys:10"
+    ],
+    "validation": [],
+    "test": [
+      "formal_reasoning_math:10",
+      "formal_reasoning_math:4",
+      "formal_reasoning_math:16",
+      "formal_reasoning_math:11",
+      "formal_reasoning_math:30",
+      "formal_reasoning_phys:19",
+      "formal_reasoning_phys:15",
+      "formal_reasoning_phys:11"
+    ]
+  },
+  "excluded_subsets": [
+    "bundled_shopping",
+    "progressive_search",
+    "group_travel_planner"
+  ]
+}
